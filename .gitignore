@@ -1,0 +1,7 @@
+# 忽略
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+.idea/
+.vscode/
